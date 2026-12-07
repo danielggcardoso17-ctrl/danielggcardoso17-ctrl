@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Daniel 👋
 
-<!--
-**danielggcardoso17-ctrl/danielggcardoso17-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at Centro Universitário Estácio de Belém, Brazil.
 
-Here are some ideas to get you started:
+I learn by building small, hands-on projects — and publishing them here so I can see my progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+
+- **Data Structures & Algorithms** — arrays, linked lists, stacks and queues (freeCodeCamp, visual course by Sumit Saha)
+- **Back-end security basics** — threat modelling with STRIDE, OWASP Top 10
+- **Python** — my main language for practising new ideas
+- **English** — practising every day, including reading docs and watching courses in English
+
+## 🚀 Featured projects
+
+| Project | What it is |
+|---|---|
+| [playlist-linked-list](https://github.com/danielggcardoso17-ctrl/playlist-linked-list) | Music playlist in Python using a Linked List, with a terminal menu to add, show and play songs. |
+| [gerador-de-senhas-python](https://github.com/danielggcardoso17-ctrl/gerador-de-senhas-python) | Secure random password generator in Python, using `secrets` instead of `random`. |
+| [tarefas80](https://github.com/danielggcardoso17-ctrl/tarefas80) | Terminal program in Node.js with an interactive menu of math, geometry and conversion exercises. |
+| [conversor-de-texto-para-binario](https://github.com/danielggcardoso17-ctrl/conversor-de-texto-para-binario) | Web tool that converts text to binary (HTML + JavaScript + CSS). |
+
+## 🛠️ Tech I'm using
+
+`Python` · `JavaScript / Node.js` · `HTML & CSS` · `Git & GitHub`
+
+## 📌 Next steps for me
+
+- Add a front-end to the playlist project
+- Build a task list using a Linked List
+- Keep finishing the back-end security course, one short section at a time
